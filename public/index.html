@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campeonatos de Futebol 2025</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Campeonatos de Futebol 2025</h1>
+  </header>
+
+  <!-- Seção de seleção de campeonato -->
+  <section class="select-section">
+    <select id="select-campeonato">
+      <option value="">Selecione um campeonato</option>
+      <option value="brasileirao">Brasileirão Série A</option>
+      <option value="libertadores">Copa Libertadores</option>
+    </select>
+    <button id="btn-carregar">Carregar Campeonato</button>
+  </section>
+
+  <!-- Barra de pesquisa -->
+  <section class="search-section">
+    <input type="text" id="search-input" placeholder="Pesquisar time...">
+    <button id="search-btn">Pesquisar</button>
+  </section>
+
+  <!-- Brasileirão -->
+  <section class="championship" id="brasileirao-section">
+    <h2>Brasileirão Série A</h2>
+    <table id="tabela-brasileirao">
+      <thead>
+        <tr>
+          <th>Posição</th>
+          <th>Time</th>
+          <th>Estado</th>
+          <th>Estádio</th>
+          <th>Pontos</th>
+          <th>Jogos</th>
+          <th>Vitórias</th>
+          <th>Empates</th>
+          <th>Derrotas</th>
+          <th>Saldo de Gols</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Libertadores -->
+  <section class="championship" id="libertadores-section">
+    <h2>Copa Libertadores</h2>
+    <div id="libertadores-container"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

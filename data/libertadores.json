@@ -1,0 +1,45 @@
+{
+  "championship_id": "conmebol_libertadores_2025",
+  "name": "Copa Libertadores",
+  "season": "2025",
+  "status": "em_andamento",
+  "last_updated": "2025-10-26T12:00:00-03:00",
+  "stages": {
+    "fase_de_grupos": {
+      "description": "32 equipes divididas em 8 grupos de 4 times cada. Os dois primeiros de cada grupo avançam para as oitavas de final.",
+      "groups": {
+        "A": ["Botafogo", "Estudiantes", "Universidad de Chile", "Atlético Bucaramanga"],
+        "B": ["Flamengo", "River Plate", "Colo-Colo", "Atlético Nacional"],
+        "C": ["São Paulo", "Vélez Sarsfield", "Universitario", "Deportivo Cali"],
+        "D": ["Internacional", "Racing Club", "Antofagasta", "Millonarios"],
+        "E": ["Fortaleza", "Boca Juniors", "O'Higgins", "Santa Fe"],
+        "F": ["Athletico-PR", "Atlético Tucumán", "Unión Española", "Independiente Medellín"],
+        "G": ["Palmeiras", "Newell's Old Boys", "La Serena", "Cúcuta Deportivo"],
+        "H": ["Bahia", "Independiente Santa Fe", "Palestino", "Once Caldas"]
+      }
+    },
+    "oitavas_de_final": [
+      { "home": "LDU Quito", "away": "Botafogo" },
+      { "home": "São Paulo", "away": "Atlético Nacional" },
+      { "home": "Vélez Sarsfield", "away": "Fortaleza" },
+      { "home": "Racing Club", "away": "Flamengo" },
+      { "home": "River Plate", "away": "Universitario" },
+      { "home": "Palmeiras", "away": "Libertad" },
+      { "home": "Estudiantes de La Plata", "away": "São Paulo" },
+      { "home": "Internacional", "away": "Flamengo" }
+    ],
+    "quartas_de_final": [
+      { "home": "LDU Quito", "away": "Palmeiras" },
+      { "home": "Racing Club", "away": "Flamengo" },
+      { "home": "River Plate", "away": "Vélez Sarsfield" },
+      { "home": "São Paulo", "away": "Internacional" }
+    ],
+    "semifinais": [
+      { "home": "LDU Quito", "away": "Palmeiras" },
+      { "home": "Racing Club", "away": "Flamengo" }
+    ],
+    "final": [
+      { "home": "Flamengo", "away": "Palmeiras", "stadium": "Maracanã", "date": "2025-11-29" }
+    ]
+  }
+}

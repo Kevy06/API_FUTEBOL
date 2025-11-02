@@ -1,0 +1,29 @@
+{
+  "championship_id": "brasileirao_2025",
+  "name": "Campeonato Brasileiro Série A",
+  "season": "2025",
+  "status": "em_andamento",
+  "last_updated": "2025-10-26T12:00:00-03:00",
+  "teams": [
+    { "team_id": "palmeiras", "name": "Palmeiras", "position": 1, "points": 61, "played": 28, "wins": 19, "draws": 4, "losses": 5, "goal_diff": 27 },
+    { "team_id": "flamengo", "name": "Flamengo", "position": 2, "points": 61, "played": 29, "wins": 18, "draws": 7, "losses": 4, "goal_diff": 40 },
+    { "team_id": "cruzeiro", "name": "Cruzeiro", "position": 3, "points": 56, "played": 29, "wins": 16, "draws": 8, "losses": 5, "goal_diff": 21 },
+    { "team_id": "mirassol", "name": "Mirassol", "position": 4, "points": 55, "played": 30, "wins": 15, "draws": 10, "losses": 5, "goal_diff": 21 },
+    { "team_id": "bahia", "name": "Bahia", "position": 5, "points": 49, "played": 30, "wins": 13, "draws": 10, "losses": 7, "goal_diff": 6 },
+    { "team_id": "botafogo", "name": "Botafogo", "position": 6, "points": 46, "played": 29, "wins": 13, "draws": 7, "losses": 9, "goal_diff": 13 },
+    { "team_id": "fluminense", "name": "Fluminense", "position": 7, "points": 44, "played": 29, "wins": 12, "draws": 8, "losses": 9, "goal_diff": 1 },
+    { "team_id": "sao_paulo", "name": "São Paulo", "position": 8, "points": 41, "played": 30, "wins": 11, "draws": 8, "losses": 11, "goal_diff": 0 },
+    { "team_id": "corinthians", "name": "Corinthians", "position": 9, "points": 40, "played": 30, "wins": 11, "draws": 7, "losses": 12, "goal_diff": -1 },
+    { "team_id": "fortaleza", "name": "Fortaleza", "position": 10, "points": 39, "played": 30, "wins": 10, "draws": 9, "losses": 11, "goal_diff": -2 },
+    { "team_id": "internacional", "name": "Internacional", "position": 11, "points": 38, "played": 30, "wins": 9, "draws": 11, "losses": 10, "goal_diff": -3 },
+    { "team_id": "gremio", "name": "Grêmio", "position": 12, "points": 37, "played": 30, "wins": 9, "draws": 10, "losses": 11, "goal_diff": -4 },
+    { "team_id": "red_bull_bragantino", "name": "Red Bull Bragantino", "position": 13, "points": 36, "played": 30, "wins": 9, "draws": 9, "losses": 12, "goal_diff": -5 },
+    { "team_id": "vasco_da_gama", "name": "Vasco da Gama", "position": 14, "points": 35, "played": 30, "wins": 8, "draws": 11, "losses": 11, "goal_diff": -6 },
+    { "team_id": "ceara", "name": "Ceará", "position": 15, "points": 34, "played": 30, "wins": 8, "draws": 10, "losses": 12, "goal_diff": -7 },
+    { "team_id": "sport", "name": "Sport", "position": 16, "points": 33, "played": 30, "wins": 7, "draws": 12, "losses": 11, "goal_diff": -8 },
+    { "team_id": "juventude", "name": "Juventude", "position": 17, "points": 32, "played": 30, "wins": 7, "draws": 11, "losses": 12, "goal_diff": -9 },
+    { "team_id": "santos", "name": "Santos", "position": 18, "points": 31, "played": 30, "wins": 6, "draws": 13, "losses": 11, "goal_diff": -10 },
+    { "team_id": "vitoria", "name": "Vitória", "position": 19, "points": 30, "played": 30, "wins": 6, "draws": 12, "losses": 12, "goal_diff": -11 },
+    { "team_id": "athletico_pr", "name": "Athletico-PR", "position": 20, "points": 29, "played": 30, "wins": 5, "draws": 14, "losses": 11, "goal_diff": -12 }
+  ]
+}
